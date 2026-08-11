@@ -1449,7 +1449,7 @@ const OrdersPage = () => {
 //   1) API_BASE — server manzili
 //   2) MOCK — false qilinadi, fetch haqiqiy so'rov yuboradi
 
-const API_BASE = "https://premolux-beckend.onrender.com";
+const API_BASE = "https://premolux-full.onrender.com";
 const MOCK = false;                // backend ulandi
 
 class ApiError extends Error {
